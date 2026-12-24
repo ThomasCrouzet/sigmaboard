@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>SIGMABOARD</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪵</text></svg>">
+<style>/*FONTS*/
+/*CSS*/</style>
+</head>
+<body class="hold">
+<div class="rays"></div>
+<div id="app" inert>
+  <header>
+    <div class="logo stroke"><span>SIGMA<b>BOARD</b></span></div>
+    <form class="search" role="search"><input id="q" type="text" autocomplete="off" placeholder="Demande à chat (finis par « quoi »)" aria-label="Demande à chat"><div class="answer" id="ans" role="status"></div></form>
+    <div class="iq" role="meter" aria-label="QI restant" aria-valuemin="0" aria-valuemax="100" id="iqm"><i id="iqb"></i><span class="stroke"><span style="position:static;padding:0">QI RESTANT</span><b id="iqn" style="font-weight:400">100</b></span></div>
+    <div class="chips">
+      <div class="chip"><span id="clock">00:00</span><small>heure de l'Ohio</small></div>
+      <div class="chip"><span class="n67">67°</span><small>ressenti skibidi</small></div>
+    </div>
+    <div class="acts">
+      <button class="btn sq" id="snd" aria-label="Couper ou remettre le son">🔇</button>
+      <button class="btn sq" id="bang" aria-label="Flashbang : changer de thème" title="Flashbang">💡</button>
+      <button class="btn boss" id="boss" title="Échap">LE CHEF ARRIVE</button>
+    </div>
+  </header>
+  <main>
+    <div class="left">
+      <section class="cast" id="cast" aria-label="Services"></section>
+      <section class="tools" aria-label="Outils">
+        <div class="box"><h3>AURA DE L'ÉQUIPE <small id="auraN">+0</small></h3><canvas id="aura" aria-hidden="true"></canvas><p id="auraEv">En attente d'une dinguerie.</p></div>
+        <div class="box"><h3>FANUM TAX <small>RAM : 16 Go</small></h3>
+          <div class="tax">
+            <div>Chrome<span>14,2 Go</span><u style="--w:89%;--b:var(--red)"><i></i></u></div>
+            <div>Teams<span>9,1 Go</span><u style="--w:57%;--b:var(--pink)"><i></i></u></div>
+            <div>Onglets « à lire »<span>6,7 Go</span><u style="--w:42%;--b:var(--orange)"><i></i></u></div>
+            <div>Ton vrai travail<span>0,1 Go</span><u style="--w:2%;--b:var(--green)"><i></i></u></div>
+          </div><p>Ne fais pas l'addition.</p></div>
+        <div class="box"><h3>CASINO DE LA PROD</h3>
+          <div class="reels" id="reels" aria-hidden="true"><div class="reel"><span>🚀</span></div><div class="reel"><span>🔥</span></div><div class="reel"><span>🚀</span></div></div>
+          <button class="btn" id="spin">DÉPLOYER</button><p id="luck" role="status">On est vendredi, il est 16 h 59. Vas-y.</p></div>
+        <div class="box"><h3>LA PRESSE</h3><button class="press" id="press" aria-label="Actionner la presse hydraulique"><span class="vict" id="vict">📅</span><span class="ram"></span></button><p id="victName">le planning</p></div>
+      </section>
+    </div>
+    <section class="phone" aria-label="Vidéo en cours">
+      <canvas id="run" aria-label="Jeu : flèches gauche et droite pour changer de voie, flèche haut pour sauter"></canvas>
+      <div class="tabs stroke"><span>Abonnements</span><b>Pour toi</b></div>
+      <div class="reddit"><div><i></i>r/SuisJeLeProblème, il y a 67 min</div><strong>J'ai déployé un vendredi à 16 h 59. Suis-je le problème ?</strong></div>
+      <div class="capt" id="capt" aria-hidden="true"></div>
+      <div class="chat" id="chat" aria-hidden="true"></div>
+      <div class="rail"><button id="like" aria-label="J'aime"><span>❤️</span><i id="likes" style="font-style:normal">6 767</i></button><button id="com" aria-label="Commenter"><span>💬</span>67</button><button id="share" aria-label="Partager"><span>↪️</span>feur</button></div>
+      <div class="hud"><span class="stroke">AURA <span id="score">0</span></span><small id="pilot">flèches ou clic : tu joues</small></div>
+    </section>
+  </main>
+  <div class="tick"><b>FLASH INFO</b><div id="tick"></div></div>
+</div>
+
+<div class="layer" id="reveal" role="dialog" aria-label="Créature"><div><span class="rar"></span><span class="pic"></span><h2 class="stroke"></h2><p></p></div></div>
+<div class="layer" id="sixseven" aria-hidden="true"><div><span class="stroke">6</span><span class="stroke">7</span></div></div>
+<div class="layer" id="knock" aria-hidden="true"><svg class="crack" viewBox="0 0 1000 600" preserveAspectRatio="none"><path d="M430 300 L380 210 L400 140 L350 60 L365 0 M430 300 L330 320 L250 290 L140 330 L0 310 M430 300 L450 400 L410 470 L440 600"/><path d="M560 220 L640 150 L630 80 L700 0 M560 220 L680 250 L760 220 L880 270 L1000 240 M560 220 L520 120 L545 0 M560 220 L600 330 L700 420 L720 600"/><path d="M500 420 L380 480 L300 600 M500 420 L620 470 L820 460 L1000 540 M500 420 L540 520 L520 600 M500 420 L300 400 L120 460 L0 440 M430 300 L560 220 L500 420 Z"/></svg><span class="pic"></span><b class="stroke"></b></div>
+<div class="layer" id="end" role="dialog" aria-label="Fin"><div><h2>:(</h2><h3>Ton cerveau a rencontré un problème et doit redémarrer.<br>Récupération : 67 % (elle restera à 67 %).</h3>
+  <dl><div><dt>Temps perdu</dt><dd id="eT"></dd></div><div><dt>Aura finale</dt><dd id="eA"></dd></div><div><dt>Clics regrettés</dt><dd id="eC"></dd></div></dl>
+  <nav><button class="btn again" id="again">RÉAPPARAÎTRE</button><button class="btn" id="copy">COPIER MON SCORE</button></nav><small>Code d'arrêt : SKIBIDI_NOT_HANDLED_EXCEPTION</small></div></div>
+<div id="toast" role="status"></div>
+<div id="flash"></div>
+<div class="layer" id="work" aria-label="Tableur"></div>
+<div id="gate"><div class="rays"></div>
+  <h1 class="stroke" style="color:var(--yellow)">SIGMA<br>BOARD</h1>
+  <p>Le dashboard d'infra qui te coûte du QI à chaque seconde.</p>
+  <div class="parade" id="parade"></div>
+  <div class="enter"><button class="btn go" id="goLoud">ENTRER, SON À FOND</button><button class="btn" id="goMute">JE SUIS EN RÉUNION</button></div>
+  <label><input type="checkbox" id="calm">Version calme : peu de mouvement, aucun flash</label>
+  <p><kbd>Échap</kbd> si le chef arrive</p>
+</div>
+<script>/*CHARS*/
+/*APP*/</script>
+</body>
+</html>
